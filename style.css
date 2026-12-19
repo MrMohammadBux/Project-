@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    font-family: arial;
+
+}
+.nave-bar{
+    height: 70px;
+    background-color: darkblue;
+    border: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.nave-logo{
+    height: 60px;
+    width: 120px;
+
+}
+.logo{
+    background-image: url(logo.png);
+    height: 60px;
+    width: 120px;
+    background-size: cover;
+}
+.home-btn{
+    height: 40px;
+    width: 150px;
+}
+.Home-bt{
+    height: 40px;
+    width: 150x;
+    border: 2px;
+border-radius: 10px
+
+}
+#drop-down{
+    color: white;
+}
+.Store a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+.About-us a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+.contect-us a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+.gallary a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+
+}
+.hero-section{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd7CRevpO8Aaa18TlXECNFcdwlKENI6GakaHH1AymyTA&s=10);
+    height:1000px;
+    background-size: cover;
+    
+}
