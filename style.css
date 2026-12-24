@@ -5,7 +5,7 @@
 }
 .nave-bar{
     height: 70px;
-    background-color: darkblue;
+    background-color: #042142;
     border: 0.5px;
     display: flex;
     align-items: center;
@@ -23,7 +23,9 @@
     height: 60px;
     width: 120px;
     background-size: cover;
+    color: #042142;
 }
+
 .home-btn{
     height: 40px;
     width: 150px;
@@ -32,11 +34,14 @@
     height: 40px;
     width: 150x;
     border: 2px;
-border-radius: 10px
+border-radius: 10px;
+color: #FFFFFF;
+background-color:darkslategray;
 
 }
 #drop-down{
-    color: white;
+    color: #FFFFFF;
+    
 }
 .Store a{
     text-decoration: none;
@@ -59,9 +64,64 @@ border-radius: 10px
     font-weight: 500;
 
 }
-.hero-section{
-    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd7CRevpO8Aaa18TlXECNFcdwlKENI6GakaHH1AymyTA&s=10);
-    height:1000px;
-    background-size: cover;
+.shop-section{
+    display: inline;
+    display: flex;
+    margin-left: 10px;
+    margin-top: 20px;
+    gap: 15px;
+    margin-right: 10px;
     
+}
+.card-btn button{
+    background-color: #042142;
+    color: white;
+    padding: 12px;
+    width: 170px;
+    border-radius: 25px;
+    border: 3px  solid transparent;
+    
+}
+.buton:hover{
+    border: 3px solid white;
+    
+    
+
+}
+#info-cards{
+    border-radius: 30px;
+    background-color: #FFFFFF;
+    color: #042142;
+    
+}
+#card-img{
+    border-radius:15px ;
+}
+.Third-nave{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    color:#FFFFFF ;
+    background-color: #042142;
+    padding-top: 3px;
+}
+.watch-cards{
+    display: inline;
+    display: flex;
+    margin-left: 40px;
+    margin-top: 20px;
+    gap: 15px;
+   
+    flex-wrap: wrap;
+    
+}
+#ditails{
+    justify-content: center;
+    align-items: center;
+}
+.price{
+    justify-content: center;
+    align-items: center;
 }
