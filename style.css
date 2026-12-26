@@ -1,6 +1,7 @@
 *{
     margin: 0px;
     font-family: arial;
+    border: border-box;
 
 }
 .nave-bar{
@@ -10,12 +11,20 @@
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+    border: 5px solid #042142;
+    border-radius: 10px;
 
+margin-bottom: 10px;
+
+}
+.nave-bar a{
+    font-weight: 1000;
 }
 
 .nave-logo{
     height: 60px;
     width: 120px;
+    border: 1.5px solid transparent;
 
 }
 .logo{
@@ -24,11 +33,13 @@
     width: 120px;
     background-size: cover;
     color: #042142;
+     border: 1.5px solid transparent;
 }
 
 .home-btn{
     height: 40px;
     width: 150px;
+     border: 1.5px solid transparent;
 }
 .Home-bt{
     height: 40px;
@@ -37,32 +48,61 @@
 border-radius: 10px;
 color: #FFFFFF;
 background-color:darkslategray;
+ border: 1.5px solid transparent;
 
+}
+.Home-bt:hover{
+    border: 1.5px solid white;
+    border-radius: 5px;
 }
 #drop-down{
     color: #FFFFFF;
+     border: 1.5px solid transparent;
     
+}
+#drop-down:hover{
+    border: 1.5px solid white   ;
 }
 .Store a{
     text-decoration: none;
     color: white;
     font-weight: 500;
+     border: 1.5px solid transparent;
 }
 .About-us a{
     text-decoration: none;
     color: white;
     font-weight: 500;
+     border: 1.5px solid transparent;
 }
 .contect-us a{
     text-decoration: none;
     color: white;
     font-weight: 500;
+     border: 1.5px solid transparent;
 }
 .gallary a{
     text-decoration: none;
     color: white;
     font-weight: 500;
+     border: 1.5px solid transparent;
 
+}
+#technology{
+    color: #FFFFFF;
+    border: 1.5px solid transparent;
+}
+#technology:hover{
+    border: 1.5px solid white;
+}
+.nave-bar a:hover{
+    border: 1.5px solid white;
+    border-radius: 5px;
+}
+.hero-slides{
+    border: 15px solid #FFFFFF;
+    border-radius: 15px;
+    
 }
 .shop-section{
     display: inline;
@@ -72,6 +112,7 @@ background-color:darkslategray;
     gap: 15px;
     margin-right: 10px;
     
+    
 }
 .card-btn button{
     background-color: #042142;
@@ -80,6 +121,7 @@ background-color:darkslategray;
     width: 170px;
     border-radius: 25px;
     border: 3px  solid transparent;
+    margin-bottom: 10px;
     
 }
 .buton:hover{
@@ -106,6 +148,9 @@ background-color:darkslategray;
     color:#FFFFFF ;
     background-color: #042142;
     padding-top: 3px;
+    margin-left: 10px;
+    border-radius:  25px;
+    margin-right: 10px;
 }
 .watch-cards{
     display: inline;
@@ -124,4 +169,64 @@ background-color:darkslategray;
 .price{
     justify-content: center;
     align-items: center;
+}
+footer{
+    height: 300px;
+    background-color: #042142;
+    margin-top: 30px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    justify-content: space-evenly;
+    display: flex;
+}
+.scrolling-stikey{
+    height: 50px;
+    margin-top: 10px;
+    background-color: #042142;
+    border-radius: 25px;
+    
+}
+.Products{
+    color:white ;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 200px;
+    margin-left: 50px;
+    padding-top: 50px;
+
+    
+}
+.Products a{
+    color: white;
+    text-decoration: none;
+    border: 1px solid transparent;
+
+}
+.Menue{
+    color:white ;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 200px;
+    margin-left: 50px;
+    padding-top: 50px;
+}
+.Menue a{
+     color: white;
+    text-decoration: none;
+    border: 1px solid transparent;
+
+}
+.contect{
+    color:white ;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 210px;
+    margin-left: 50px;
+    padding-top: 50px;
+}
+.contect p{
+    color: #FFFFFF;
 }
