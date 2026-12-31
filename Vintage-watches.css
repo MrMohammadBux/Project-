@@ -1,0 +1,31 @@
+
+*{
+    margin: 0px;
+    font-family: arial;
+    border: border-box;
+}
+
+#Navbar{
+    background-color: #042142;
+    justify-content: space-evenly;
+    
+}
+#Navbar a{
+    color: #FFFFFF;
+}
+.logo{
+    background-image: url(logo.png);
+    display: flex;
+    background-size: cover;
+    height: 60px;
+    width: 110px;
+    align-items: center;
+    margin-right: 50px;
+}
+#drop-down li a{
+    color: black;
+}
+#drop-down li a:hover{
+    background-color: gray;
+    
+}
